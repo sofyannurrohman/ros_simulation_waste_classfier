@@ -1,0 +1,55 @@
+# ROS build artifacts
+build/
+devel/
+install/
+log/
+
+# Catkin / Colcon workspace
+*.workspace
+*.cmake
+*.catkin
+*.catkin_tools
+
+# CMake and make files
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.cmake
+*.make
+
+# Compiled object files
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ROS message/service generated files
+msg_gen/
+srv_gen/
+*_msgs/
+*_srvs/
+
+# ROS launch logs
+*.launch.*
+*.launch.xml
+
+# Environment files
+.env
+*.env
+
+# IDE / Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.log
+*.tmp
+*.bak
